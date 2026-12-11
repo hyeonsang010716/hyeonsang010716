@@ -10,7 +10,7 @@
 
 - **Zero → Production, repeatedly** — Built, deployed, and operated AI services for real companies, from the first line of code through day-to-day operations.
 - **Beyond Python** — Studied Spring to push past Python's backend limits, then migrated a FastAPI backend to Spring.
-- **Open Source** — Building OpenDocKit, and shipping fixes to widely used AI agent frameworks.
+- **Open Source** — Building OpenDocKit, and shipping fixes to widely used AI frameworks and developer tools.
 
 ## Featured Project
 
@@ -41,7 +41,7 @@
 
 ## Open Source Contributions
 
-<p align="center"><b>260 merged PRs across 16 open-source projects</b></p>
+<p align="center"><b>291 merged PRs across 17 open-source projects</b></p>
 
 <p align="center">
   <a href="https://github.com/openai/openai-agents-python/pulls?q=is%3Apr+is%3Amerged+author%3Ahyeonsang010716"><img src="https://github.com/openai.png?size=96" width="44" alt="OpenAI" title="OpenAI"></a>
@@ -54,6 +54,7 @@
   <a href="https://github.com/NousResearch/hermes-agent/pulls?q=is%3Apr+is%3Amerged+author%3Ahyeonsang010716"><img src="https://github.com/NousResearch.png?size=96" width="44" alt="Nous Research" title="Nous Research"></a>
   <a href="https://github.com/langgenius/dify-plugins/pulls?q=is%3Apr+is%3Amerged+author%3Ahyeonsang010716"><img src="https://github.com/langgenius.png?size=96" width="44" alt="Dify" title="Dify"></a>
   <a href="https://github.com/HKUDS/LightRAG/pulls?q=is%3Apr+is%3Amerged+author%3Ahyeonsang010716"><img src="https://github.com/HKUDS.png?size=96" width="44" alt="HKUDS" title="HKUDS"></a>
+  <a href="https://github.com/makeplane/plane/pulls?q=is%3Apr+is%3Amerged+author%3Ahyeonsang010716"><img src="https://github.com/makeplane.png?size=96" width="44" alt="Plane" title="Plane"></a>
   <a href="https://github.com/presenton/presenton/pulls?q=is%3Apr+is%3Amerged+author%3Ahyeonsang010716"><img src="https://github.com/presenton.png?size=96" width="44" alt="Presenton" title="Presenton"></a>
   <a href="https://github.com/y-crdt/pycrdt/pulls?q=is%3Apr+is%3Amerged+author%3Ahyeonsang010716"><img src="https://github.com/y-crdt.png?size=96" width="44" alt="y-crdt" title="y-crdt"></a>
 </p>
@@ -67,7 +68,7 @@
 - **LangChain** — [Stopped models from overwriting each other's semantic cache entries, with a rerunnable migration](https://github.com/langchain-ai/langchain-redis/pull/220)
 
 <details>
-<summary><b>All 16 projects and highlights</b></summary>
+<summary><b>All 17 projects and highlights</b></summary>
 
 <br>
 
@@ -87,6 +88,7 @@
 | [**Dify Plugins**](https://github.com/langgenius/dify-plugins) ![stars](https://img.shields.io/github/stars/langgenius/dify-plugins?style=flat-square&label=%E2%98%85) | Dify | [![merged PRs](https://img.shields.io/github/issues-search/langgenius/dify-plugins?query=is%3Apr%20is%3Amerged%20author%3Ahyeonsang010716&label=PRs&color=2ea44f&style=flat-square)](https://github.com/langgenius/dify-plugins/pulls?q=is%3Apr+is%3Amerged+author%3Ahyeonsang010716) | Document-reading plugin |
 | [**LightRAG**](https://github.com/HKUDS/LightRAG) ![stars](https://img.shields.io/github/stars/HKUDS/LightRAG?style=flat-square&label=%E2%98%85) | HKUDS | [![merged PRs](https://img.shields.io/github/issues-search/HKUDS/LightRAG?query=is%3Apr%20is%3Amerged%20author%3Ahyeonsang010716&label=PRs&color=2ea44f&style=flat-square)](https://github.com/HKUDS/LightRAG/pulls?q=is%3Apr+is%3Amerged+author%3Ahyeonsang010716) | Document parser engines |
 | [**DeepTutor**](https://github.com/HKUDS/DeepTutor) ![stars](https://img.shields.io/github/stars/HKUDS/DeepTutor?style=flat-square&label=%E2%98%85) | HKUDS | [![merged PRs](https://img.shields.io/github/issues-search/HKUDS/DeepTutor?query=is%3Apr%20is%3Amerged%20author%3Ahyeonsang010716&label=PRs&color=2ea44f&style=flat-square)](https://github.com/HKUDS/DeepTutor/pulls?q=is%3Apr+is%3Amerged+author%3Ahyeonsang010716) | Runtime cancellation, LLM streaming |
+| [**Plane**](https://github.com/makeplane/plane) ![stars](https://img.shields.io/github/stars/makeplane/plane?style=flat-square&label=%E2%98%85) | Plane | [![merged PRs](https://img.shields.io/github/issues-search/makeplane/plane?query=is%3Apr%20is%3Amerged%20author%3Ahyeonsang010716&label=PRs&color=2ea44f&style=flat-square)](https://github.com/makeplane/plane/pulls?q=is%3Apr+is%3Amerged+author%3Ahyeonsang010716) | Saved view filters |
 | [**Presenton**](https://github.com/presenton/presenton) ![stars](https://img.shields.io/github/stars/presenton/presenton?style=flat-square&label=%E2%98%85) | Presenton | [![merged PRs](https://img.shields.io/github/issues-search/presenton/presenton?query=is%3Apr%20is%3Amerged%20author%3Ahyeonsang010716&label=PRs&color=2ea44f&style=flat-square)](https://github.com/presenton/presenton/pulls?q=is%3Apr+is%3Amerged+author%3Ahyeonsang010716) | Desktop app startup |
 | [**pycrdt**](https://github.com/y-crdt/pycrdt) ![stars](https://img.shields.io/github/stars/y-crdt/pycrdt?style=flat-square&label=%E2%98%85) | y-crdt | [![merged PRs](https://img.shields.io/github/issues-search/y-crdt/pycrdt?query=is%3Apr%20is%3Amerged%20author%3Ahyeonsang010716&label=PRs&color=2ea44f&style=flat-square)](https://github.com/y-crdt/pycrdt/pulls?q=is%3Apr+is%3Amerged+author%3Ahyeonsang010716) | Transaction safety, error handling |
 
@@ -146,6 +148,9 @@
 **HKUDS · DeepTutor**
 - [Raised streamed provider errors instead of answering with them](https://github.com/HKUDS/DeepTutor/pull/1298)
 - [Cancelled the capability when a turn is stopped](https://github.com/HKUDS/DeepTutor/pull/1413)
+
+**Plane · plane**
+- [Fixed saved views dropping the intake status filter, which crashed saved analytics](https://github.com/makeplane/plane/pull/10231)
 
 **Presenton · presenton**
 - [Fixed port probing that marked busy ports as free on macOS, breaking desktop app startup](https://github.com/presenton/presenton/pull/1027)
