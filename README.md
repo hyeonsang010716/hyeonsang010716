@@ -31,17 +31,19 @@
 <p align="center">
   <a href="https://pypi.org/project/opendockit/"><img alt="PyPI" src="https://img.shields.io/pypi/v/opendockit?style=flat-square"></a>
   <a href="https://pepy.tech/projects/opendockit"><img alt="Downloads" src="https://img.shields.io/pepy/dt/opendockit?style=flat-square&label=downloads"></a>
+  <a href="https://github.com/neuml/txtai/pull/1848"><img alt="txtai" src="https://img.shields.io/badge/txtai-extraction%20backend-f59e0b?style=flat-square"></a>
   <a href="https://github.com/NousResearch/hermes-agent/blob/main/plugin-catalog/opendockit.yaml"><img alt="Hermes Agent" src="https://img.shields.io/badge/Hermes%20Agent-plugin%20catalog-6e56cf?style=flat-square"></a>
   <a href="https://marketplace.dify.ai/plugin/hyeonsang010716/opendockit"><img alt="Dify Marketplace" src="https://img.shields.io/badge/Dify-Marketplace-155eef?style=flat-square"></a>
 </p>
 
 - **Keeps the most structure** — 49/49 structure checks in its [open benchmark](https://github.com/hyeonsang010716/OpenDocKit/blob/main/benchmarks/README.md), vs. 36 for Docling and 31 for MarkItDown
 - **The only one that reads HWP/HWPX** of the five tools compared, with an HWP 5.x parser written from scratch
-- **Built for agents** — MCP server, LangChain, LlamaIndex, Open WebUI and Claude Code; reviewed into the Hermes Agent catalog and the Dify Marketplace, and listed as a LightRAG parser engine
+- **Built for agents** — MCP server, LangChain, LlamaIndex, Open WebUI and Claude Code
+- **Adopted by other projects** — merged into [txtai](https://github.com/neuml/txtai/pull/1848) as a text extraction backend, reviewed into the Hermes Agent catalog and the Dify Marketplace, and listed as a LightRAG parser engine
 
 ## Open Source Contributions
 
-<p align="center"><b>291 merged PRs across 17 open-source projects</b></p>
+<p align="center"><b>298 merged PRs across 18 open-source projects</b></p>
 
 <p align="center">
   <a href="https://github.com/openai/openai-agents-python/pulls?q=is%3Apr+is%3Amerged+author%3Ahyeonsang010716"><img src="https://github.com/openai.png?size=96" width="44" alt="OpenAI" title="OpenAI"></a>
@@ -53,6 +55,7 @@
   <a href="https://github.com/redis/redis-vl-python/pulls?q=is%3Apr+is%3Amerged+author%3Ahyeonsang010716"><img src="https://github.com/redis.png?size=96" width="44" alt="Redis" title="Redis"></a>
   <a href="https://github.com/NousResearch/hermes-agent/pulls?q=is%3Apr+is%3Amerged+author%3Ahyeonsang010716"><img src="https://github.com/NousResearch.png?size=96" width="44" alt="Nous Research" title="Nous Research"></a>
   <a href="https://github.com/langgenius/dify-plugins/pulls?q=is%3Apr+is%3Amerged+author%3Ahyeonsang010716"><img src="https://github.com/langgenius.png?size=96" width="44" alt="Dify" title="Dify"></a>
+  <a href="https://github.com/neuml/txtai/pulls?q=is%3Apr+is%3Amerged+author%3Ahyeonsang010716"><img src="https://github.com/neuml.png?size=96" width="44" alt="NeuML" title="NeuML"></a>
   <a href="https://github.com/HKUDS/LightRAG/pulls?q=is%3Apr+is%3Amerged+author%3Ahyeonsang010716"><img src="https://github.com/HKUDS.png?size=96" width="44" alt="HKUDS" title="HKUDS"></a>
   <a href="https://github.com/makeplane/plane/pulls?q=is%3Apr+is%3Amerged+author%3Ahyeonsang010716"><img src="https://github.com/makeplane.png?size=96" width="44" alt="Plane" title="Plane"></a>
   <a href="https://github.com/presenton/presenton/pulls?q=is%3Apr+is%3Amerged+author%3Ahyeonsang010716"><img src="https://github.com/presenton.png?size=96" width="44" alt="Presenton" title="Presenton"></a>
@@ -68,7 +71,7 @@
 - **LangChain** — [Stopped models from overwriting each other's semantic cache entries, with a rerunnable migration](https://github.com/langchain-ai/langchain-redis/pull/220)
 
 <details>
-<summary><b>All 17 projects and highlights</b></summary>
+<summary><b>All 18 projects and highlights</b></summary>
 
 <br>
 
@@ -86,6 +89,7 @@
 | [**RedisVL**](https://github.com/redis/redis-vl-python) ![stars](https://img.shields.io/github/stars/redis/redis-vl-python?style=flat-square&label=%E2%98%85) | Redis | [![merged PRs](https://img.shields.io/github/issues-search/redis/redis-vl-python?query=is%3Apr%20is%3Amerged%20author%3Ahyeonsang010716&label=PRs&color=2ea44f&style=flat-square)](https://github.com/redis/redis-vl-python/pulls?q=is%3Apr+is%3Amerged+author%3Ahyeonsang010716) | Hybrid search |
 | [**Hermes Agent**](https://github.com/NousResearch/hermes-agent) ![stars](https://img.shields.io/github/stars/NousResearch/hermes-agent?style=flat-square&label=%E2%98%85) | Nous Research | [![merged PRs](https://img.shields.io/github/issues-search/NousResearch/hermes-agent?query=is%3Apr%20is%3Amerged%20author%3Ahyeonsang010716&label=PRs&color=2ea44f&style=flat-square)](https://github.com/NousResearch/hermes-agent/pulls?q=is%3Apr+is%3Amerged+author%3Ahyeonsang010716) | Document-reading plugin |
 | [**Dify Plugins**](https://github.com/langgenius/dify-plugins) ![stars](https://img.shields.io/github/stars/langgenius/dify-plugins?style=flat-square&label=%E2%98%85) | Dify | [![merged PRs](https://img.shields.io/github/issues-search/langgenius/dify-plugins?query=is%3Apr%20is%3Amerged%20author%3Ahyeonsang010716&label=PRs&color=2ea44f&style=flat-square)](https://github.com/langgenius/dify-plugins/pulls?q=is%3Apr+is%3Amerged+author%3Ahyeonsang010716) | Document-reading plugin |
+| [**txtai**](https://github.com/neuml/txtai) ![stars](https://img.shields.io/github/stars/neuml/txtai?style=flat-square&label=%E2%98%85) | NeuML | [![merged PRs](https://img.shields.io/github/issues-search/neuml/txtai?query=is%3Apr%20is%3Amerged%20author%3Ahyeonsang010716&label=PRs&color=2ea44f&style=flat-square)](https://github.com/neuml/txtai/pulls?q=is%3Apr+is%3Amerged+author%3Ahyeonsang010716) | Text extraction backend |
 | [**LightRAG**](https://github.com/HKUDS/LightRAG) ![stars](https://img.shields.io/github/stars/HKUDS/LightRAG?style=flat-square&label=%E2%98%85) | HKUDS | [![merged PRs](https://img.shields.io/github/issues-search/HKUDS/LightRAG?query=is%3Apr%20is%3Amerged%20author%3Ahyeonsang010716&label=PRs&color=2ea44f&style=flat-square)](https://github.com/HKUDS/LightRAG/pulls?q=is%3Apr+is%3Amerged+author%3Ahyeonsang010716) | Document parser engines |
 | [**DeepTutor**](https://github.com/HKUDS/DeepTutor) ![stars](https://img.shields.io/github/stars/HKUDS/DeepTutor?style=flat-square&label=%E2%98%85) | HKUDS | [![merged PRs](https://img.shields.io/github/issues-search/HKUDS/DeepTutor?query=is%3Apr%20is%3Amerged%20author%3Ahyeonsang010716&label=PRs&color=2ea44f&style=flat-square)](https://github.com/HKUDS/DeepTutor/pulls?q=is%3Apr+is%3Amerged+author%3Ahyeonsang010716) | Runtime cancellation, LLM streaming |
 | [**Plane**](https://github.com/makeplane/plane) ![stars](https://img.shields.io/github/stars/makeplane/plane?style=flat-square&label=%E2%98%85) | Plane | [![merged PRs](https://img.shields.io/github/issues-search/makeplane/plane?query=is%3Apr%20is%3Amerged%20author%3Ahyeonsang010716&label=PRs&color=2ea44f&style=flat-square)](https://github.com/makeplane/plane/pulls?q=is%3Apr+is%3Amerged+author%3Ahyeonsang010716) | Saved view filters |
@@ -140,6 +144,9 @@
 
 **Dify · dify-plugins**
 - [Published my OpenDocKit plugin to the Dify Marketplace, adding the HWP/HWPX support Dify's built-in extractors lack](https://github.com/langgenius/dify-plugins/pull/3792)
+
+**NeuML · txtai**
+- [Added OpenDocKit as a text extraction backend, reading Office, HWP and email without Java or models](https://github.com/neuml/txtai/pull/1848)
 
 **HKUDS · LightRAG**
 - [Got OpenDocKit listed as the first published parser engine in LightRAG's docs](https://github.com/HKUDS/LightRAG/pull/4690)
