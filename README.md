@@ -1,6 +1,6 @@
 # Cho Hyeon Sang
 
-#### LLM Agent Developer · Creator of OpenDocKit · Open-source contributor to OpenAI, Google & AWS
+#### LLM Agent Developer · Creator of OpenDocKit · Open-source contributor to Chrome's PDFium, OpenAI, Google & AWS
 
 ![Hyeonsang's GitHub stats](https://github-stats-extended.vercel.app/api?username=hyeonsang010716&show_icons=true&theme=tokyonight&hide=issues)
 
@@ -43,11 +43,12 @@
 
 ## Open Source Contributions
 
-<p align="center"><b>298 merged PRs across 18 open-source projects</b></p>
+<p align="center"><b>303 merged contributions across 19 open-source projects</b></p>
 
 <p align="center">
   <a href="https://github.com/openai/openai-agents-python/pulls?q=is%3Apr+is%3Amerged+author%3Ahyeonsang010716"><img src="https://github.com/openai.png?size=96" width="44" alt="OpenAI" title="OpenAI"></a>
   <a href="https://github.com/google/adk-python/pulls?q=is%3Apr+is%3Aclosed+author%3Ahyeonsang010716"><img src="https://github.com/google.png?size=96" width="44" alt="Google" title="Google"></a>
+  <a href="https://pdfium-review.googlesource.com/q/owner:5363308+status:merged"><img src="https://github.com/chromium.png?size=96" width="44" alt="Chromium" title="Chromium · PDFium"></a>
   <a href="https://github.com/aws-powertools/powertools-lambda-python/pulls?q=is%3Apr+is%3Amerged+author%3Ahyeonsang010716"><img src="https://github.com/aws.png?size=96" width="44" alt="AWS" title="AWS"></a>
   <a href="https://github.com/huggingface/huggingface_hub/pulls?q=is%3Apr+is%3Amerged+author%3Ahyeonsang010716"><img src="https://github.com/huggingface.png?size=96" width="44" alt="Hugging Face" title="Hugging Face"></a>
   <a href="https://github.com/bytedance/deer-flow/pulls?q=is%3Apr+is%3Amerged+author%3Ahyeonsang010716"><img src="https://github.com/bytedance.png?size=96" width="44" alt="ByteDance" title="ByteDance"></a>
@@ -63,6 +64,7 @@
 </p>
 
 **Selected work**
+- **Chromium** — [Fixed a crash in Chrome's PDF engine when a JPEG 2000 image has fewer channels than its color space](https://pdfium.googlesource.com/pdfium/+/6d510e7358e2ee2cd20cb105e75b24a14a62aeaf)
 - **OpenAI** — [Kept MCP Streamable HTTP sessions alive through a transient 5xx](https://github.com/openai/openai-agents-python/pull/5061)
 - **Google** — [Stopped private model reasoning from reaching Memory Bank](https://github.com/google/adk-python/pull/7851)
 - **AWS** — [Stopped Bedrock Agent tool context from leaking into the next Lambda invocation](https://github.com/aws-powertools/powertools-lambda-python/pull/8874)
@@ -71,12 +73,13 @@
 - **LangChain** — [Stopped models from overwriting each other's semantic cache entries, with a rerunnable migration](https://github.com/langchain-ai/langchain-redis/pull/220)
 
 <details>
-<summary><b>All 18 projects and highlights</b></summary>
+<summary><b>All 19 projects and highlights</b></summary>
 
 <br>
 
 | Project | Org | Merged | Focus |
 |:--|:--|:--:|:--|
+| [**PDFium**](https://pdfium.googlesource.com/pdfium/) | Chromium | [![merged changes](https://img.shields.io/badge/CLs-1-2ea44f?style=flat-square)](https://pdfium-review.googlesource.com/q/owner:5363308+status:merged) | JPEG 2000 image decoding |
 | [**DeerFlow**](https://github.com/bytedance/deer-flow) ![stars](https://img.shields.io/github/stars/bytedance/deer-flow?style=flat-square&label=%E2%98%85) | ByteDance | [![merged PRs](https://img.shields.io/github/issues-search/bytedance/deer-flow?query=is%3Apr%20is%3Amerged%20author%3Ahyeonsang010716&label=PRs&color=2ea44f&style=flat-square)](https://github.com/bytedance/deer-flow/pulls?q=is%3Apr+is%3Amerged+author%3Ahyeonsang010716) | Security hardening, distributed runtime, observability |
 | [**OpenAI Agents SDK**](https://github.com/openai/openai-agents-python) ![stars](https://img.shields.io/github/stars/openai/openai-agents-python?style=flat-square&label=%E2%98%85) | OpenAI | [![merged PRs](https://img.shields.io/github/issues-search/openai/openai-agents-python?query=is%3Apr%20is%3Amerged%20author%3Ahyeonsang010716&label=PRs&color=2ea44f&style=flat-square)](https://github.com/openai/openai-agents-python/pulls?q=is%3Apr+is%3Amerged+author%3Ahyeonsang010716) | MCP, run resumption, sandbox, tracing |
 | [**Codex Security**](https://github.com/openai/codex-security) ![stars](https://img.shields.io/github/stars/openai/codex-security?style=flat-square&label=%E2%98%85) | OpenAI | [![merged PRs](https://img.shields.io/github/issues-search/openai/codex-security?query=is%3Apr%20is%3Amerged%20author%3Ahyeonsang010716&label=PRs&color=2ea44f&style=flat-square)](https://github.com/openai/codex-security/pulls?q=is%3Apr+is%3Amerged+author%3Ahyeonsang010716) | Findings index |
@@ -100,6 +103,9 @@
 <summary><b>Highlights by project</b></summary>
 
 <br>
+
+**Chromium · pdfium**
+- [Fixed a crash in Chrome's PDF engine when a JPEG 2000 image has fewer channels than its color space](https://pdfium.googlesource.com/pdfium/+/6d510e7358e2ee2cd20cb105e75b24a14a62aeaf)
 
 **ByteDance · DeerFlow**
 - [Closed two bypasses of the prompt-injection guardrail](https://github.com/bytedance/deer-flow/pull/5375)
